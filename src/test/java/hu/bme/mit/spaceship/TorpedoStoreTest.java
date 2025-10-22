@@ -29,4 +29,13 @@ class TorpedoStoreTest {
         assertEquals(false, result);
     }
 
+    @Test
+    void getTorpedoCount_test() {
+        TorpedoStore store = new TorpedoStore(-1);
+
+        int count = store.getTorpedoCount();
+        boolean result = true;
+         if (count <0) result = false;
+        assertEquals(false,result);
+    }
 }
