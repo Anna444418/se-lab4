@@ -17,4 +17,16 @@ class TorpedoStoreTest {
         // Assert
         assertEquals(true, result);
     }
+
+    @Test
+    void fire_Fail() {
+        TorpedoStore store = new TorpedoStore(0);
+
+        // Act
+        boolean result = store.fire(1);
+
+        // Assert
+        assertEquals(false, result);
+    }
+
 }
